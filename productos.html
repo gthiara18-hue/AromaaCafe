@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aroma Café | Productos</title>
+
+    <meta name="description"
+        content="Descubre nuestros cafés, bebidas frías, postres y panadería artesanal.">
+
+    <meta name="author" content="Thiara González">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+<!--================ HEADER =================-->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="img/logo.img/logo.png" alt="Logo Aroma Café">
+        </a>
+    </div>
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html" class="activo">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="desarrolladores.html">Desarrolladores</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+        </ul>
+    </nav>
+    <button id="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+    <button id="modoOscuro">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</header>
+
+<!--================ BANNER =================-->
+<section id="banner-productos">
+    <img src="img/productos.img/banner.png" alt="Productos">
+    <div class="contenido-banner">
+        <h1>Nuestros Productos</h1>
+        <p>
+            Descubrí una selección de cafés de especialidad, bebidas refrescantes,
+            postres artesanales y panadería preparada diariamente para acompañar
+            cada momento.
+        </p>
+        <a href="#cafes" class="btn-banner">
+            Explorar Menú
+        </a>
+    </div>
+</section>
+
+<!--================ CAFÉS =================-->
+<section id="cafes">
+    <h2>Cafés Calientes</h2>
+    <div class="contenedor-productos">
+        <!-- Espresso -->
+        <article class="producto">
+            <img src="img/productos.img/01-espresso.png" alt="Espresso">
+            <span class="categoria">Café Caliente</span>
+            <h3>Espresso</h3>
+            <p>Café intenso preparado con granos seleccionados.</p>
+            <h4>Gs. 18.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/01-espresso.png"
+                data-nombre="Espresso"
+                data-categoria="Café Caliente"
+                data-precio="Gs. 18.000"
+                data-descripcion="Café intenso preparado con granos seleccionados de alta calidad y un aroma inconfundible.">
+                Ver más
+            </button>
+        </article>
+
+        <!-- Cappuccino -->
+        <article class="producto">
+            <img src="img/productos.img/02-cappuccino.png" alt="Cappuccino">
+            <span class="categoria">Café Caliente</span>
+            <h3>Cappuccino</h3>
+            <p>Espresso con leche vaporizada y espuma cremosa.</p>
+            <h4>Gs. 22.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/02-cappuccino.png"
+                data-nombre="Cappuccino"
+                data-categoria="Café Caliente"
+                data-precio="Gs. 22.000"
+                data-descripcion="Espresso con leche vaporizada y abundante espuma para un sabor suave y equilibrado.">
+                Ver más
+            </button>
+        </article>
+
+        <!-- Latte -->
+        <article class="producto">
+            <img src="img/productos.img/03-latte.png" alt="Latte">
+            <span class="categoria">Café Caliente</span>
+            <h3>Latte</h3>
+            <p>Espresso con abundante leche vaporizada.</p>
+            <h4>Gs. 23.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/03-latte.png"
+                data-nombre="Latte"
+                data-categoria="Café Caliente"
+                data-precio="Gs. 23.000"
+                data-descripcion="Suave combinación de espresso y leche vaporizada con una textura cremosa.">
+                Ver más
+            </button>
+        </article>
+
+        <!-- Mocaccino -->
+        <article class="producto">
+            <img src="img/productos.img/04-mocaccino.png" alt="Mocaccino">
+            <span class="categoria">Café Caliente</span>
+            <h3>Mocaccino</h3>
+            <p>Espresso con chocolate y leche espumada.</p>
+            <h4>Gs. 25.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/04-mocaccino.png"
+                data-nombre="Mocaccino"
+                data-categoria="Café Caliente"
+                data-precio="Gs. 25.000"
+                data-descripcion="La combinación perfecta entre café premium, chocolate y leche espumada.">
+                Ver más
+            </button>
+        </article>
+
+        <!-- Americano -->
+        <article class="producto">
+            <img src="img/productos.img/05-americano.png" alt="Americano">
+            <span class="categoria">Café Caliente</span>
+            <h3>Americano</h3>
+            <p>Espresso suavizado con agua caliente.</p>
+            <h4>Gs. 20.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/05-americano.png"
+                data-nombre="Americano"
+                data-categoria="Café Caliente"
+                data-precio="Gs. 20.000"
+                data-descripcion="Café clásico con un sabor intenso y un aroma inigualable.">
+                Ver más
+            </button>
+        </article>
+    </div>
+</section>
+
+<!--================ BEBIDAS FRÍAS =================-->
+<section id="bebidas">
+    <h2>Bebidas Frías</h2>
+    <div class="contenedor-productos">
+        <!-- Frappé -->
+        <article class="producto">
+            <img src="img/productos.img/frappe.png" alt="Frappé">
+            <span class="categoria">Bebida Fría</span>
+            <h3>Frappé</h3>
+            <p>Café helado con crema batida.</p>
+            <h4>Gs. 27.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/06-frappe.png"
+                data-nombre="Frappé"
+                data-categoria="Bebida Fría"
+                data-precio="Gs. 27.000"
+                data-descripcion="Refrescante bebida preparada con café, hielo y crema batida.">
+                Ver más
+            </button>
+        </article>
+
+        <!-- Frappé Chocolate -->
+        <article class="producto">
+            <img src="img/productos.img/frappeChoco.png" alt="Frappé Chocolate">
+            <span class="categoria">Bebida Fría</span>
+            <h3>Frappé Chocolate</h3>
+            <p>Chocolate helado con crema.</p>
+            <h4>Gs. 29.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/07-frappe-chocolate.png"
+                data-nombre="Frappé Chocolate"
+                data-categoria="Bebida Fría"
+                data-precio="Gs. 29.000"
+                data-descripcion="Chocolate premium licuado con hielo y crema batida.">
+                Ver más
+            </button>
+        </article>
+    </div>
+</section>
+
+<!--================ POSTRES =================-->
+<section id="postres">
+    <h2>Postres Artesanales</h2>
+    <div class="contenedor-productos">
+        <article class="producto">
+            <img src="img/productos.img/08-cheesecake.png" alt="Cheesecake">
+            <span class="categoria">Postre</span>
+            <h3>Cheesecake</h3>
+            <p>Suave tarta de queso con frutos rojos.</p>
+            <h4>Gs.24.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/08-cheesecake.png"
+                data-nombre="Cheesecake"
+                data-categoria="Postre"
+                data-precio="Gs.24.000"
+                data-descripcion="Cheesecake artesanal preparado diariamente con ingredientes frescos.">
+                Ver más
+            </button>
+        </article>
+
+        <article class="producto">
+            <img src="img/productos.img/09-brownie.png" alt="Brownie">
+            <span class="categoria">Postre</span>
+            <h3>Brownie</h3>
+            <p>Brownie artesanal de chocolate.</p>
+            <h4>Gs.18.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/09-brownie.png"
+                data-nombre="Brownie"
+                data-categoria="Postre"
+                data-precio="Gs.18.000"
+                data-descripcion="Brownie húmedo elaborado con chocolate premium.">
+                Ver más
+            </button>
+        </article>
+
+        <article class="producto">
+            <img src="img/productos.img/10-muffin.png" alt="Muffin">
+            <span class="categoria">Postre</span>
+            <h3>Muffin</h3>
+            <p>Muffin recién horneado.</p>
+            <h4>Gs.16.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/10-muffin.png"
+                data-nombre="Muffin"
+                data-categoria="Postre"
+                data-precio="Gs.16.000"
+                data-descripcion="Muffin artesanal preparado diariamente con ingredientes frescos.">
+                Ver más
+            </button>
+        </article>
+    </div>
+</section>
+
+<!--================ PANADERÍA =================-->
+<section id="panaderia">
+    <h2>Panadería Artesanal</h2>
+    <div class="contenedor-productos">
+        <article class="producto">
+            <img src="img/productos.img/11-croissant.png" alt="Croissant">
+            <span class="categoria">Panadería</span>
+            <h3>Croissant</h3>
+            <p>Croissant de mantequilla.</p>
+            <h4>Gs.15.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/11-croissant.png"
+                data-nombre="Croissant"
+                data-categoria="Panadería"
+                data-precio="Gs.15.000"
+                data-descripcion="Croissant recién horneado con mantequilla y capas crujientes.">
+                Ver más
+            </button>
+        </article>
+
+        <article class="producto">
+            <img src="img/productos.img/12-cookies.png" alt="Cookies">
+            <span class="categoria">Panadería</span>
+            <h3>Cookies</h3>
+            <p>Cookies con chispas de chocolate.</p>
+            <h4>Gs.14.000</h4>
+            <button
+                class="btn-vermas"
+                data-imagen="img/productos.img/12-cookies.png"
+                data-nombre="Cookies"
+                data-categoria="Panadería"
+                data-precio="Gs.14.000"
+                data-descripcion="Galletas artesanales ideales para acompañar un café.">
+                Ver más
+            </button>
+        </article>
+    </div>
+</section>
+
+<!--================ MODAL =================-->
+<div id="modalProducto" class="modal">
+    <div class="modal-contenido">
+        <img id="modalImagen" src="" alt="Producto">
+        <span id="modalCategoria" class="categoria-modal"></span>
+        <h2 id="modalTitulo"></h2>
+        <p id="modalDescripcion"></p>
+        <h3 id="modalPrecio"></h3>
+        <div class="estrellas-modal">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <button id="cerrarModal" class="btn-cerrar">
+            Cerrar
+        </button>
+    </div>
+</div>
+
+<!--================ FOOTER =================-->
+<footer>
+    <h3>Aroma Café</h3>
+    <p><i class="fas fa-map-marker-alt"></i> Asunción - Paraguay</p>
+    <p><i class="fas fa-phone"></i> (0985) 402-434</p>
+    <p><i class="fas fa-envelope"></i> contacto@aromacafe.com</p>
+    <div class="redes">
+        <a href="https://facebook.com" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/595985402434" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <p>© 2026 Aroma Café | Todos los derechos reservados.</p>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/js/modoOscuro.js"></script>
+<script src="js/header.js"></script>
+<script src="js/producto.js"></script>
+<script src="js/animaciones.js"></script>
+<script src="js/js/loader.js"></script>
+
+</body>
+</html>

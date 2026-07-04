@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aroma Café | Productos</title>
+
+    <meta name="description"
+        content="Descubre nuestros cafés, bebidas frías, postres y panadería artesanal.">
+
+    <meta name="author" content="Thiara González">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+<!--================ HEADER =================-->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="img/logo.img/logo.png" alt="Logo Aroma Café">
+        </a>
+    </div>
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html" class="activo">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="desarrolladores.html">Desarrolladores</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+        </ul>
+    </nav>
+    <button id="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+    <button id="modoOscuro">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</header>
+
+<!--================ CONTACTO =================-->
+<section id="contacto">
+    <h2>Información de Contacto</h2>
+    <div class="contenedor-contacto">
+        <div class="info-contacto">
+    <div class="dato">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+            <h3>Dirección</h3>
+            <p>Asunción - Paraguay</p>
+        </div>
+    </div>
+
+    <div class="dato">
+        <i class="fas fa-phone"></i>
+        <div>
+            <h3>Teléfono</h3>
+            <p>(0985) 402-434</p>
+        </div>
+    </div>
+
+    <div class="dato">
+        <i class="fas fa-envelope"></i>
+        <div>
+            <h3>Correo</h3>
+            <p>contacto@aromacafe.com</p>
+        </div>
+    </div>
+
+    <div class="dato">
+        <i class="fas fa-clock"></i>
+        <div>
+            <h3>Horario</h3>
+            <p>Lunes a Domingo<br>07:00 - 22:00</p>
+        </div>
+    </div>
+</div>
+<div class="formulario-contacto">
+<form id="formContacto">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre completo"
+required>
+
+<input
+type="email"
+id="correo"
+placeholder="Correo electrónico"
+required>
+
+<input
+type="text"
+id="asunto"
+placeholder="Asunto"
+required>
+
+<textarea
+id="mensaje"
+rows="7"
+placeholder="Escriba su mensaje..."
+required></textarea>
+<button type="submit">
+Enviar Mensaje
+</button>
+</form>
+</div>
+</div>
+</section>
+<section id="mapa">
+<h2>Ubicación</h2>
+<iframe
+src="https://www.google.com/maps?q=Asunción,Paraguay&output=embed"
+loading="lazy">
+</iframe>
+</section>
+
+<!--================ FOOTER =================-->
+<footer>
+    <h3>Aroma Café</h3>
+    <p><i class="fas fa-map-marker-alt"></i> Asunción - Paraguay</p>
+    <p><i class="fas fa-phone"></i> (0985) 402-434</p>
+    <p><i class="fas fa-envelope"></i> contacto@aromacafe.com</p>
+    <div class="redes">
+        <a href="https://facebook.com" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/595985402434" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <p>© 2026 Aroma Café | Todos los derechos reservados.</p>
+</footer>
+<script src="js/js/modoOscuro.js"></script>
+<script src="js/js/menu.js"></script>
+<script src="js/js/header.js"></script>
+<script src="js/js/loader.js"></script>
+<script src="js/contacto.js"></script>
+    
+</body>
+</html>

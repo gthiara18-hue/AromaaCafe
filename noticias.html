@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Café | Noticias</title>
+    <meta name="description" content="Noticias y novedades de Aroma Café">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!--================ LOADER =================-->
+<div id="loader">
+    <div class="loader-contenido">
+        <i class="fa-solid fa-mug-hot"></i>
+        <h2>Aroma Café</h2>
+        <p>Preparando tu experiencia...</p>
+    </div>
+</div>
+
+<!--================ HEADER ================-->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="img/logo.img/logo.png" alt="Logo Aroma Café">
+        </a>
+    </div>
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="preguntas.html">Preguntas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="desarrolladora.html">Desarrolladores</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+        </ul>
+    </nav>
+    <button id="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+    <button id="modoOscuro">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</header>
+
+<!--================ BANNER =================-->
+<section id="banner-noticias">
+    <img src="img/noticias/banner.png" alt="Noticias Aroma Café">
+    <div class="overlay"></div>
+    <div class="contenido-banner">
+        <h1>Últimas Noticias</h1>
+        <p>
+            Descubrí todas las novedades, promociones y eventos especiales de Aroma Café.
+        </p>
+        <a href="#noticias" class="btn-banner">
+            Ver Noticias
+        </a>
+    </div>
+</section>
+
+<!--================ NOTICIAS =================-->
+<section id="noticias">
+    <h2>Últimas Noticias</h2>
+    <div class="contenedor-noticias">
+        <article class="card-noticia">
+    <img src="img/noticias/cafe.png" alt="Nuevo Blend">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            10 Julio 2026
+        </span>
+        <h3>Nuevo Blend Premium</h3>
+        <p>
+            Descubrí nuestro nuevo café de origen colombiano con notas de chocolate y avellanas.
+        </p>
+       <button
+class="btn-leer"
+data-imagen="img/noticias/cafe.png"
+data-fecha="10 Julio 2026"
+data-titulo="Nuevo Blend Premium"
+data-texto="Presentamos nuestro nuevo Blend Premium elaborado con granos seleccionados de origen colombiano. Su sabor combina notas de chocolate y avellanas, ofreciendo una experiencia única para los amantes del café.">
+
+Leer más
+</button>
+    </div>
+</article>
+<article class="card-noticia">
+    <img src="img/noticias/postres.png" alt="Postres">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            05 Julio 2026
+        </span>
+        <h3>Nueva Línea de Postres</h3>
+        <p>
+            Incorporamos nuevos cheesecakes, brownies y muffins preparados artesanalmente.
+        </p>
+        <button
+class="btn-leer"
+data-imagen="img/noticias/postres.png"
+data-fecha="05 Julio 2026"
+data-titulo="Nueva Línea de Postres"
+data-texto="En Aroma Café ampliamos nuestro menú con una exquisita selección de postres artesanales. Incorporamos nuevos cheesecakes, brownies, muffins y tartas elaboradas diariamente con ingredientes frescos y de alta calidad, ideales para acompañar tu café favorito.">
+
+Leer más
+</button>
+    </div>
+</article>
+<article class="card-noticia">
+    <img src="img/noticias/musica.png" alt="Música">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            01 Julio 2026
+        </span>
+        <h3>Noches de Música</h3>
+        <p>
+            Todos los viernes disfrutá música acústica en vivo mientras compartís un café.
+        </p>
+        <button
+class="btn-leer"
+data-imagen="img/noticias/musica.png"
+data-fecha="01 Julio 2026"
+data-titulo="Noches de Música"
+data-texto="Todos los viernes, Aroma Café se llena de buena música con presentaciones acústicas en vivo de artistas locales. Disfrutá de un ambiente cálido, un excelente café y deliciosos postres mientras compartís una noche especial con amigos o en familia.">
+
+Leer más
+</button>
+    </div>
+</article>
+<article class="card-noticia">
+    <img src="img/noticias/promo.png" alt="Frappé">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            28 Junio 2026
+        </span>
+        <h3>Promoción de Frappés</h3>
+        <p>
+            Todos los miércoles llevá dos frappés al precio de uno.
+        </p>
+        <button
+class="btn-leer"
+data-imagen="img/noticias/promo.png"
+data-fecha="28 Junio 2026"
+data-titulo="Promoción de Frappés"
+data-texto="Este mes disfrutá de nuestra promoción especial de frappés. Todos los miércoles llevá dos frappés por el precio de uno y compartí un momento refrescante con quien más quieras. Elegí entre nuestros sabores clásicos y especiales preparados al instante con ingredientes de primera calidad.">
+
+Leer más
+</button>
+    </div>
+</article>
+<article class="card-noticia">
+    <img src="img/noticias/ambiente.png" alt="Medio Ambiente">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            22 Junio 2026
+        </span>
+        <h3>Compromiso Ambiental</h3>
+        <p>
+            Implementamos envases biodegradables para cuidar el medio ambiente.
+        </p>
+        <button
+class="btn-leer"
+data-imagen="img/noticias/ambiente.png"
+data-fecha="22 Junio 2026"
+data-titulo="Compromiso Ambiental"
+data-texto="En Aroma Café creemos que cada pequeña acción cuenta. Por eso incorporamos envases biodegradables, promovemos el reciclaje y seleccionamos proveedores comprometidos con el cuidado del medio ambiente. Nuestro objetivo es ofrecer una experiencia de calidad mientras contribuimos a construir un futuro más sostenible para nuestra comunidad y el planeta.">
+
+Leer más
+</button>
+    </div>
+</article>
+<article class="card-noticia">
+    <img src="img/noticias/gracias.png" alt="Clientes">
+    <div class="contenido-noticia">
+        <span class="fecha">
+            <i class="fa-solid fa-calendar-days"></i>
+            15 Junio 2026
+        </span>
+        <h3>Gracias por Elegirnos</h3>
+        <p>
+            Celebramos un nuevo aniversario junto a nuestros clientes y amigos.
+        </p>
+     <button
+class="btn-leer"
+data-imagen="img/noticias/gracias.png"
+data-fecha="15 Junio 2026"
+data-titulo="¡Gracias por Elegirnos!"
+data-texto="Queremos agradecer a cada cliente que forma parte de la familia Aroma Café. Gracias a su confianza y preferencia seguimos creciendo día a día, ofreciendo productos de calidad y un ambiente cálido para compartir momentos inolvidables. ¡Esperamos seguir acompañándolos con el mejor café y la mejor atención por muchos años más!">
+
+Leer más
+</button>
+    </div>
+</article>
+</div>
+</section>
+
+<!--================ MODAL NOTICIAS =================-->
+<div id="modalNoticias" class="modal">
+   <div class="modal-contenido">
+        <img id="modalImg" src="" alt="Noticia">
+        <span id="modalFecha" class="categoria-modal"></span>
+        <h2 id="modalTitulo"></h2>
+        <p id="modalTexto"></p>
+        <button id="cerrarNoticias" class="btn-cerrar">
+            Cerrar
+        </button>
+    </div>
+</div>
+
+<!--================ FOOTER =================-->
+<footer>
+    <h3>Aroma Café</h3>
+    <p>
+        <i class="fas fa-map-marker-alt"></i>
+        Asunción - Paraguay
+    </p>
+    <p>
+        <i class="fas fa-phone"></i>
+        (0985) 402-434
+    </p>
+    <p>
+        <i class="fas fa-envelope"></i>
+        contacto@aromacafe.com
+    </p>
+    <div class="redes">
+        <a href="https://facebook.com" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/595985402434" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <p>
+        © 2026 Aroma Café | Todos los derechos reservados.
+    </p>
+</footer>
+
+<script src="js/js/modoOscuro.js"></script>
+<script src="js/js/menu.js"></script>
+<script src="js/js/header.js"></script>
+<script src="js/js/loader.js"></script>
+<script src="js/noticias.js"></script>
+
+</body>
+</html>
